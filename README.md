@@ -171,5 +171,5 @@ Replace `YOUR-USERNAME` with your GitHub username. Check that no secrets or priv
 
 ## Author
 
-**Your Name**  
+VITRAG BARIA  
 Java Full-Stack Developer | AI Enthusiast
